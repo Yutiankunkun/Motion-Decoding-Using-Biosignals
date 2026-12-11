@@ -1,5 +1,7 @@
 ## Motion Decoding Using Biosignals with Reservoir Computing for Skateboard Trick Classification
 
+Code for my M.A. thesis at Hitotsubashi University. Paper: [Decoding Motor Behavior Using Deep Learning and Reservoir Computing](https://arxiv.org/abs/2512.06725) (arXiv:2512.06725).
+
 
 
 ### Introduction
